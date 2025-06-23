@@ -68,6 +68,18 @@ Custom model uses custom pydantic model for graph extraction. This script catego
 python src/pipelines/custom-model.py
 ```
 
+## User Story Agent
+
+The User Story Agent helps in defining user stories from a high-level feature description.
+
+### Running the Example
+
+To run the example pipeline for the User Story Agent:
+
+```bash
+python src/pipelines/user_story_pipeline.py
+```
+
 ## Graph preview 
 
 cognee provides a visualize_graph function that will render the graph for you.
