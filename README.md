@@ -80,6 +80,20 @@ To run the example pipeline for the User Story Agent:
 python src/pipelines/user_story_pipeline.py
 ```
 
+## Docstring Generation Agent
+
+The Docstring Agent uses a Large Language Model (LLM) to generate Google-style docstrings for Python functions.
+
+### Running the Example
+
+To run the example pipeline for the Docstring Agent, you first need to configure your LLM provider in a `.env` file. See the "Setup LLM" section for more details.
+
+Then, you can run the pipeline:
+
+```bash
+python src/pipelines/docstring_pipeline.py
+```
+
 ## Graph preview 
 
 cognee provides a visualize_graph function that will render the graph for you.
